@@ -1,3 +1,11 @@
+@font-face {
+    font-family: "Furgatorio Titling";
+    src: url("./font/furgatorio-titling.otf.woff2") format("woff2");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
 :root {
   --maroon: #64283a;
   --maroon-dark: #4b1c2b;
@@ -151,15 +159,24 @@ h3 {
 }
 
 #hero h1 {
+font-family: "Furgatorio Titling", serif;
   color: #fff;
   text-shadow: 0 3px 28px rgba(0, 0, 0, .38);
   text-transform: uppercase;
   letter-spacing: .055em;
-  font-size: clamp(3.8rem, 12vw, 10.3rem);
+  font-size: clamp(5rem, 16vw, 14rem);
   line-height: 1;
   margin: 0 0 16px;
-  font-weight: 700;
+  font-weight: 400;
   animation: heroReveal 1.15s cubic-bezier(.2, .7, .2, 1) both;
+}
+
+#hero h1 .hok{
+    color:#d52b24;
+}
+
+#hero h1 .kaido{
+    color:#ffffff;
 }
 
 #hero p {
@@ -372,33 +389,199 @@ h3 {
   background: #f7efed;
 }
 
-footer {
-  min-height: 205px;
-  padding: 42px clamp(20px, 6vw, 85px);
+/* FOOTER: contact details, Group 7 credits, references, and page navigation. */
+
+.site-footer {
+  min-height: 0;
+  padding: 30px clamp(20px, 4vw, 65px) 18px;
   background: var(--maroon-dark);
   color: #fff;
-  text-align: center;
-}
-
-footer h2 {
-  font-size: 1.85rem;
-  color: #fff;
-  margin-bottom: 16px;
-}
-
-footer address {
-  font-style: normal;
-  line-height: 1.9;
-}
-
-footer a {
-  color: #ffcfb4;
-}
-
-footer p {
-  margin: 17px 0 0;
   font-family: Arial, sans-serif;
-  font-size: .87rem;
+}
+
+.footer-top {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 28px;
+  padding-bottom: 22px;
+  border-bottom: 1px solid rgba(255, 255, 255, .28);
+}
+
+.footer-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+}
+
+.footer-brand img {
+  width: 48px;
+  height: 48px;
+  flex: 0 0 auto;
+  object-fit: contain;
+}
+
+.footer-brand-copy h2 {
+  margin: 0;
+  color: #fff;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(1rem, 1.8vw, 1.35rem);
+  letter-spacing: .08em;
+  text-transform: uppercase;
+}
+
+.footer-brand-copy p {
+  margin: 4px 0 0;
+  color: #f3c9c2;
+  font-size: .76rem;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+}
+
+.footer-contact {
+  display: grid;
+  grid-template-columns: repeat(2, max-content);
+  gap: 24px;
+}
+
+.footer-contact-item {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  text-align: right;
+}
+
+.footer-label,
+.footer-section-title {
+  color: #f1b7aa;
+  font-size: .72rem;
+  font-weight: 700;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+}
+
+.footer-contact a,
+.footer-references a {
+  color: #fff;
+  text-decoration: none;
+  transition: color .2s ease;
+}
+
+.footer-contact a {
+  font-size: .82rem;
+}
+
+.footer-contact a:hover,
+.footer-references a:hover {
+  color: #ffc2a8;
+  text-decoration: underline;
+}
+
+.footer-team {
+  width: 100%;
+  margin: 0;
+  padding: 20px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, .28);
+}
+
+.footer-section-title {
+  margin: 0 0 13px;
+  color: #fff;
+}
+
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.team-card {
+  min-width: 0;
+  min-height: 100px;
+  padding: 12px;
+  border: 1px solid rgba(255, 255, 255, .08);
+  border-radius: 9px;
+  background: rgba(25, 8, 14, .28);
+}
+
+.team-initial {
+  display: inline-block;
+  min-width: 29px;
+  margin-bottom: 9px;
+  padding: 3px 8px;
+  border-radius: 5px;
+  background: #a9363d;
+  color: #fff;
+  font-size: .68rem;
+  font-weight: 700;
+  text-align: center;
+  letter-spacing: .08em;
+}
+
+.team-card h4 {
+  margin: 0;
+  color: #fff;
+  font-size: .82rem;
+  line-height: 1.35;
+}
+
+.team-card p {
+  margin: 4px 0 0;
+  color: #e7cbd0;
+  font-size: .72rem;
+  line-height: 1.4;
+}
+
+.footer-references {
+  padding: 17px 0 14px;
+}
+
+.footer-references ul {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  margin: 0;
+  padding-left: 18px;
+  color: #ead9dc;
+  font-size: .73rem;
+  line-height: 1.5;
+}
+
+.footer-bottom {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 20px;
+  padding-top: 13px;
+  border-top: 1px solid rgba(255, 255, 255, .2);
+}
+
+.footer-disclaimer {
+  max-width: 850px;
+  margin: 0;
+  color: #d9c4c9;
+  font-size: .68rem;
+  line-height: 1.55;
+}
+
+.back-to-top {
+  flex: 0 0 auto;
+  padding: 6px 12px;
+  border: 1px solid rgba(255, 255, 255, .75);
+  border-radius: 20px;
+  color: #fff;
+  font-size: .68rem;
+  font-weight: 700;
+  letter-spacing: .08em;
+  text-decoration: none;
+  text-transform: uppercase;
+  transition: background .2s ease, color .2s ease;
+}
+
+.back-to-top:hover {
+  background: #fff;
+  color: var(--maroon-dark);
 }
 
 /* BONUS 2: real CSS keyframe animation, not just a hover transition. */
@@ -784,5 +967,57 @@ footer p {
 
   #guide .food-hakodate, #guide .food-nabe {
     grid-column: auto;
+  }
+}
+
+
+/* Footer responsive layout. */
+@media (max-width: 850px) {
+  .footer-top {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .footer-contact {
+    justify-content: start;
+  }
+
+  .footer-contact-item {
+    text-align: left;
+  }
+
+  .team-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .site-footer {
+    padding: 25px 18px 16px;
+  }
+
+  .footer-contact {
+    grid-template-columns: 1fr;
+    gap: 13px;
+  }
+
+  .team-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 9px;
+  }
+
+  .team-card {
+    min-height: 95px;
+    padding: 10px;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 14px;
+  }
+
+  .footer-disclaimer {
+    font-size: .66rem;
   }
 }
