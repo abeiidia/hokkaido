@@ -52,9 +52,7 @@
     <p class="hero-eyebrow">
      You can do it because it's in Hokkaido!
     </p>
-    <h1>
-     <span class="hok">HOK</span><span class="kaido">KAIDO</span>
-    </h1>
+    <h1><span class="hok">HOK</span><span class="kaido">KAIDO</span></h1>
     <p>
      Hokkaido Eats &amp; Sights: a mini guide to the northern island of
           Japan.
@@ -73,70 +71,55 @@
           second largest island of the country.
      </p>
     </div>
+    <!-- Image 2 of 3 -->
     <div class="about-visual">
-     <img alt="Red map of Japan with a pin on Hokkaido" class="about-map" src="MapofHokkaido.png"/>
+     <img alt="Map of Japan highlighting Hokkaido" class="about-map" src="MapofHokkaido.png"/>
      <img alt="Snowy Hokkaido mountain and colorful landscape" class="about-landscape" src="hokkaido2.jpg"/>
     </div>
    </section>
    
    <!-- GALLERY -->
-    
+
    <section id="gallery">
     <h2>
-     Wander through Hokkaido
+     Wander Through Hokkaido
     </h2>
-    <p>
-     This part of Japan is known for its
-     <strong>
-      wide-open wilderness
-     </strong>
-     ,
-     <em>
-      deep powder snow
-     </em>
-     ,
-     <mark>
-      hot springs
-     </mark>
-     , fresh seafood and rich dairy. Sapporo,
-          Hokkaido's vibrant capital, is world-renowned for the annual
-     <strong>
-      Sapporo Snow Festival
-     </strong>
-     , held every February, which
-          features giant sculptures made of ice and snow.
+    <p class="gallery-intro">
+     This part of Japan is known for its wide-open wilderness, deep powder snow, hot springs, fresh seafood and rich dairy. Sapporo, Hokkaido’s vibrant capital, is world-renowned for the annual Sapporo Snow Festival which is held every February of the year, which features giant sculptures made of ice and snow. Beyond of its seasonal festivities, earned its reputation as a top culinary destination as the birthplace of ramen noodles in miso broth, and the city’s ramen is now one of Japan’s top regional dishes.
     </p>
-    <div class="gallery">
-     <figure>
-      <img alt="Hokkaido mountain range with sea" src="hakodate.jpg"/>
-      <figcaption>
-       City Lights
-      </figcaption>
+    <div aria-label="Hokkaido destinations" class="gallery destination-gallery">
+     <figure aria-label="HAKODATE" class="destination-card" tabindex="0">
+      <img alt="City lights and harbor at Hakodate" loading="lazy" src="hakodate.jpg"/>
      </figure>
-     <figure>
-      <img alt="Rows of colorful flower fields on rolling hills" src="zion-c-qfVIIIXaB18-unsplash.jpg"/>
-      <figcaption>
-       Flower fields
-      </figcaption>
+     <figure aria-label="FURANO" class="destination-card" tabindex="0">
+      <img alt="Flower fields in Furano" loading="lazy" src="furano.jpg"/>
      </figure>
-     <figure>
-      <img alt="Snow-covered outdoor hot spring" src="Hot springs.jpg"/>
-      <figcaption>
-       Hot springs
-      </figcaption>
+     <figure aria-label="ABASHIRI" class="destination-card" tabindex="0">
+      <img alt="Icebreaking sightseeing in Abashiri" loading="lazy" src="abashiri.png"/>
      </figure>
-     <figure>
-      <img alt="Autumn pond with red and yellow trees and a ancestral shrine" src="North Japan, Hokkaido.jpg"/>
-      <figcaption>
-       Historic Sapporo
-      </figcaption>
+     <figure aria-label="OTARU" class="destination-card" tabindex="0">
+      <img alt="Coastal view of Otaru" loading="lazy" src="otaru.jpg"/>
      </figure>
-     <figure>
-      <img alt="Otaru and a mountain top view with fences" src="otaru.jpg"/>
-      <figcaption>
-       Coastline
-      </figcaption>
+     <figure aria-label="SAPPORO" class="destination-card" tabindex="0">
+      <img alt="Historic red brick building in Sapporo" loading="lazy" src="sapporo.jpg"/>
      </figure>
+     <div aria-label="Hovered destination" aria-live="off" class="hover-destination">
+      <span class="hover-name hover-name-1">
+       HAKODATE
+      </span>
+      <span class="hover-name hover-name-2">
+       FURANO
+      </span>
+      <span class="hover-name hover-name-3">
+       ABASHIRI
+      </span>
+      <span class="hover-name hover-name-4">
+       OTARU
+      </span>
+      <span class="hover-name hover-name-5">
+       SAPPORO
+      </span>
+     </div>
     </div>
    </section>
    <!-- GUIDE -->
@@ -144,106 +127,306 @@
     <h2>
      Taste of Hokkaido
     </h2>
-    <div aria-label="Hokkaido food gallery" class="food-gallery">
-     <figure class="food-item food-ramen">
-      <img alt="Sapporo miso ramen" src="sapporo-ramen_i2de3d.png"/>
-     </figure>
-     <figure class="food-item food-meat">
-      <img alt="Hokkaido grilled meat with vegetables" src="meat.png"/>
-     </figure>
-     <figure class="food-item food-beer">
-      <div class="beer-container">
-       <img alt="Sapporo beer can" src="beer.png"/>
-      </div>
-     </figure>
-     <figure class="food-item food-hakodate">
-      <img alt="Hakodate ramen in a bowl" src="HAKODATE RAMEN (1).png"/>
-     </figure>
-     <figure class="food-item food-nabe">
-      <img alt="Ishikari nabe hot pot" src="ishikari-nabe-thumb-550x550.png"/>
-     </figure>
+    <article class="food-feature food-feature-1">
+     <img alt="Sapporo Miso Ramen" class="food-photo" loading="lazy" src="sapporo-ramen_i2de3d.png"/>
+     <h3>
+      Sapporo Miso Ramen
+     </h3>
+     <p class="food-japanese" lang="ja">
+      札幌味噌ラーメン
+     </p>
+     <p class="food-description">
+      Served in a rich miso soup and topped with butter, sweet corn, bean sprouts and pork, this winter warmer is on the menu at ramen restaurants throughout Sapporo and the rest of Hokkaido.
+     </p>
+     <p class="food-allergy">
+      May contain: soy, wheat, egg, sesame, dairy, seafood, pork, and nuts.
+     </p>
+    </article>
+    <article class="food-feature food-feature-2">
+     <img alt="Jingisukan" class="food-photo" loading="lazy" src="meat.png"/>
+     <h3>
+      Jingisukan
+     </h3>
+     <p class="food-japanese" lang="ja">
+      ジンギスカン
+     </p>
+     <p class="food-description">
+      Cuts of lamb or mutton and vegetables are cooked at the table on a domed metal grill. Served with dipping sauces, it is a delicious communal style of dining. The dish&rsquo;s name refers to Genghis Khan.
+     </p>
+     <p class="food-allergy">
+      May contain: soy, wheat, sesame, meat proteins, and dipping-sauce ingredients such as garlic, apples or citrus.
+     </p>
+    </article>
+    <article class="food-feature food-feature-3">
+     <img alt="Hakodate Shio Ramen" class="food-photo" loading="lazy" src="HAKODATE RAMEN (1).png"/>
+     <h3>
+      Hakodate Shio Ramen
+     </h3>
+     <p class="food-japanese" lang="ja">
+      函館塩ラーメン
+     </p>
+     <p class="food-description">
+      Served in a light, clear salt-flavored broth and topped with tender pork slices, bamboo shoots and green onions, this classic specialty is a staple throughout Hakodate and southern Hokkaido.
+     </p>
+     <p class="food-allergy">
+      May contain: wheat, soy, seafood (fish or shellfish), egg and sesame.
+     </p>
+    </article>
+    <article class="food-feature food-feature-4">
+     <img alt="Ishikari Nabe" class="food-photo" loading="lazy" src="ishikari-nabe-thumb-550x550.png"/>
+     <h3>
+      Ishikari Nabe
+     </h3>
+     <p class="food-japanese" lang="ja">
+      石狩鍋
+     </p>
+     <p class="food-description">
+      A comforting salmon hotpot from Hokkaido, combining fresh salmon, sliced potatoes, daikon radish and carrots simmered in miso broth. This warming, filling meal is meant to be shared and is often topped with butter.
+     </p>
+     <p class="food-allergy">
+      May contain: fish (especially salmon), soy, dairy, sesame and shellfish.
+     </p>
+    </article>
+    <article class="food-feature food-feature-5">
+
+     <img alt="Sapporo Beer" class="food-photo" loading="lazy" src="beer.png"/>
+     <h3>
+      Sapporo Beer
+     </h3>
+     <p class="food-japanese" lang="ja">
+      サッポロビール
+     </p>
+     <p class="food-description">
+      One of Japan&rsquo;s oldest beer brands and a symbol of Hokkaido&rsquo;s brewing heritage. Known for its crisp, clean taste and balanced bitterness, it pairs well with rich regional dishes such as jingisukan.
+     </p>
+     <p class="food-allergy">
+      Contains barley (gluten); may contain sulfites. Not suitable for people avoiding alcohol. Check ingredients if you have sensitivities.
+     </p>
+    </article>
+   </section>
+   <section class="visit-planner" id="where-when">
+    <h2>
+     Where and When
+    </h2>
+    <div class="table-scroll">
+     <table>
+      <thead>
+       <tr>
+        <th scope="col">
+         Item
+        </th>
+        <th scope="col">
+         Where
+        </th>
+        <th scope="col">
+         When
+        </th>
+        <th scope="col">
+         Price
+        </th>
+       </tr>
+      </thead>
+      <tbody>
+       <tr>
+        <td>
+         Sapporo Miso Ramen
+        </td>
+        <td>
+         Ganso Sapporo Ramen Yokocho, Susukino, Sapporo
+        </td>
+        <td>
+         Best in winter
+        </td>
+        <td>
+         800&ndash;1,200 JPY &middot; ₱318.90&ndash;₱478.36
+        </td>
+       </tr>
+       <tr>
+        <td>
+         Jingisukan
+        </td>
+        <td>
+         Sapporo Beer Garden (Garden Grill), Higashi-ku, Sapporo
+        </td>
+        <td>
+         Dinner time, all year round
+        </td>
+        <td>
+         3,000&ndash;3,999 JPY &middot; ₱1,195.89&ndash;₱1,594.12
+        </td>
+       </tr>
+       <tr>
+        <td>
+         Sapporo Beer
+        </td>
+        <td>
+         Sapporo Beer Museum, Higashi-ku, Sapporo
+        </td>
+        <td>
+         Anytime; especially with jingisukan
+        </td>
+        <td>
+         200&ndash;250 JPY &middot; ₱79.73&ndash;₱99.60
+        </td>
+       </tr>
+       <tr>
+        <td>
+         Ishikari Nabe
+        </td>
+        <td>
+         Kindaitei, Ishikari (reservation required); Oga, near Susukino Station, Sapporo
+        </td>
+        <td>
+         Best in winter
+        </td>
+        <td>
+         1,400&ndash;2,500 JPY &middot; ₱558.08&ndash;₱996.58
+        </td>
+       </tr>
+      </tbody>
+     </table>
     </div>
+    <p class="prices-note">
+     Prices and Philippine-peso estimates are from the design reference and may change.
+    </p>
+   </section>
+   <section class="allergy-note" id="food-allergy-note">
+    <h2>
+     Food and Allergy Note
+    </h2>
+    <p>
+     Ingredients change from one restaurant to another, so the allergy information on this page is only a general guide and is not medical advice. If you have a food allergy, tell the staff before you order and ask what is in your dish.
+    </p>
+    <p>
+     Raw seafood is not for everyone. Young children, older adults, and people who are pregnant or have a weakened immune system should seek medical guidance or choose cooked dishes.
+    </p>
+    <p>
+     Useful phrase: アレルギーがあります (Arerugii ga arimasu) means &ldquo;I have an allergy.&rdquo;
+    </p>
    </section>
   </main>
-  <footer id="contact" class="site-footer">
-    <div class="footer-top">
-      <div class="footer-brand">
-        <img src="logo.png" alt="Hokkaido Eats &amp; Sights logo">
-        <div class="footer-brand-copy">
-          <h2>Hokkaido Eats &amp; Sights</h2>
-          <p>Taste the North of Japan</p>
-        </div>
-      </div>
-
-      <div class="footer-contact">
-        <div class="footer-contact-item">
-          <span class="footer-label">Email</span>
-          <a href="mailto:naitsircentertainment@gmail.com">naitsircentertainment@gmail.com</a>
-        </div>
-        <div class="footer-contact-item">
-          <span class="footer-label">Phone</span>
-          <a href="tel:+639602068869">+63 960 206 8869</a>
-        </div>
-      </div>
-    </div>
-
-    <section class="footer-team" aria-labelledby="team-heading">
-      <h3 id="team-heading" class="footer-section-title">Group 7</h3>
-      <div class="team-grid">
-        <article class="team-card">
-          <span class="team-initial">CI</span>
-          <h4>Christian Ignacio</h4>
-          <p>Project Lead</p>
-        </article>
-        <article class="team-card">
-          <span class="team-initial">DB</span>
-          <h4>Drew Balunton</h4>
-          <p>HTML Builder</p>
-        </article>
-        <article class="team-card">
-          <span class="team-initial">AC</span>
-          <h4>Abigail Canovas</h4>
-          <p>CSS Stylist</p>
-        </article>
-        <article class="team-card">
-          <span class="team-initial">JB</span>
-          <h4>Judiel Bencio</h4>
-          <p>Layout Engineer</p>
-        </article>
-        <article class="team-card">
-          <span class="team-initial">AR</span>
-          <h4>Angel Roman</h4>
-          <p>Content &amp; QA</p>
-        </article>
-      </div>
-    </section>
-
-    <section class="footer-references" aria-labelledby="references-heading">
-      <h3 id="references-heading" class="footer-section-title">References</h3>
-      <ul>
-        <li>
-          <a href="https://www.visit-hokkaido.jp/en/" target="_blank" rel="noopener">
-            Visit Hokkaido (Hokkaido Tourism Organization)
-          </a>
-        </li>
-        <li>
-          <a href="https://www.japan.travel/en/" target="_blank" rel="noopener">
-            Japan National Tourism Organization
-          </a>
-        </li>
-        <li>Fonts from Google Fonts: Shippori Mincho, Zen Kaku Gothic New, Antoni</li>
-      </ul>
-    </section>
-
-    <div class="footer-bottom">
-      <p class="footer-disclaimer">
-        &copy; 2026 Group 7. Images: illustrations created for this project with the help of Claude (Anthropic).
-        Travel and food details are a general guide, not medical advice. Check the sources above, and tell
-        restaurant staff about any allergies.
+  <footer class="site-footer" id="contact">
+   <div class="footer-top">
+    <div class="footer-brand">
+     <img alt="Hokkaido Eats &amp; Sights logo" src="logo.png"/>
+     <div class="footer-brand-copy">
+      <h2>
+       Hokkaido Eats &amp; Sights
+      </h2>
+      <p>
+       Taste the North of Japan
       </p>
-      <a class="back-to-top" href="#hero">Back to top &uarr;</a>
+     </div>
     </div>
+    <div class="footer-contact">
+     <div class="footer-contact-item">
+      <span class="footer-label">
+       Email
+      </span>
+      <a href="mailto:naitsircentertainment@gmail.com">
+       naitsircentertainment@gmail.com
+      </a>
+     </div>
+     <div class="footer-contact-item">
+      <span class="footer-label">
+       Phone
+      </span>
+      <a href="tel:+639602068869">
+       +63 960 206 8869
+      </a>
+     </div>
+    </div>
+   </div>
+   <section aria-labelledby="team-heading" class="footer-team">
+    <h3 class="footer-section-title" id="team-heading">
+     Group 7
+    </h3>
+    <div class="team-grid">
+     <article class="team-card">
+      <span class="team-initial">
+       CI
+      </span>
+      <h4>
+       Christian Ignacio
+      </h4>
+      <p>
+       Project Lead
+      </p>
+     </article>
+     <article class="team-card">
+      <span class="team-initial">
+       DB
+      </span>
+      <h4>
+       Drew Balunton
+      </h4>
+      <p>
+       HTML Builder
+      </p>
+     </article>
+     <article class="team-card">
+      <span class="team-initial">
+       AC
+      </span>
+      <h4>
+       Abigail Canovas
+      </h4>
+      <p>
+       CSS Stylist
+      </p>
+     </article>
+     <article class="team-card">
+      <span class="team-initial">
+       JB
+      </span>
+      <h4>
+       Judiel Bencio
+      </h4>
+      <p>
+       Layout Engineer
+      </p>
+     </article>
+     <article class="team-card">
+      <span class="team-initial">
+       AR
+      </span>
+      <h4>
+       Angel Roman
+      </h4>
+      <p>
+       Content &amp; QA
+      </p>
+     </article>
+    </div>
+   </section>
+   <section aria-labelledby="references-heading" class="footer-references">
+    <h3 class="footer-section-title" id="references-heading">
+     References
+    </h3>
+    <ul>
+     <li>
+      <a href="https://www.visit-hokkaido.jp/en/" rel="noopener" target="_blank">
+       Visit Hokkaido (Hokkaido Tourism Organization)
+      </a>
+     </li>
+     <li>
+      <a href="https://www.japan.travel/en/" rel="noopener" target="_blank">
+       Japan National Tourism Organization
+      </a>
+     </li>
+     <li>
+      Fonts from Google Fonts: Shippori Mincho, Zen Kaku Gothic New, Antoni
+     </li>
+    </ul>
+   </section>
+   <div class="footer-bottom">
+    <p class="footer-disclaimer">
+     &copy; 2026 Group 7. Images and information on this website were gathered from the internet. Travel and food details are a general guide, not medical advice. Check the sources and tell restaurant staff about any allergies.
+    </p>
+    <a class="back-to-top" href="#hero">
+     Back to top &uarr;
+    </a>
+   </div>
   </footer>
  </body>
 </html>
-

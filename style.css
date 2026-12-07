@@ -120,7 +120,6 @@ h3 {
   color: var(--maroon);
 }
 
-/* Wide photographic hero like the PDF; image comes from existing HTML file name. */
 
 #hero {
   position: relative;
@@ -166,7 +165,7 @@ font-family: "Furgatorio Titling", serif;
   letter-spacing: .055em;
   font-size: clamp(5rem, 16vw, 14rem);
   line-height: 1;
-  margin: 0 0 16px;
+  margin: 60px 0 16px;
   font-weight: 400;
   animation: heroReveal 1.15s cubic-bezier(.2, .7, .2, 1) both;
 }
@@ -189,8 +188,6 @@ font-family: "Furgatorio Titling", serif;
   animation: taglineReveal 1.2s .25s ease-out both;
 }
 
-/* The actual hero img remains in HTML (accessible alt text) but is visually
-   hidden because that same file is displayed as the hero background. */
 
 #hero > img {
   position: absolute;
@@ -200,7 +197,6 @@ font-family: "Furgatorio Titling", serif;
   clip-path: inset(50%);
 }
 
-/* About: image and copy sit side-by-side as in the reference. */
 
 #about {
   display: grid;
@@ -232,7 +228,6 @@ font-family: "Furgatorio Titling", serif;
   object-fit: contain;
 }
 
-/* Gallery: 4 across and one on the next row at large widths. */
 
 #gallery {
   max-width: none;
@@ -301,7 +296,6 @@ font-family: "Furgatorio Titling", serif;
   padding-top: 10px;
 }
 
-/* Food panel: deep maroon section from the design reference. */
 
 #guide {
   width: 100%;
@@ -584,7 +578,6 @@ font-family: "Furgatorio Titling", serif;
   color: var(--maroon-dark);
 }
 
-/* BONUS 2: real CSS keyframe animation, not just a hover transition. */
 
 @keyframes heroReveal {
   from {
@@ -705,7 +698,6 @@ font-family: "Furgatorio Titling", serif;
   }
 }
 
-/* Logo at top left; sticky positioning is still applied to header. */
 
 .site-brand {
   display: inline-flex;
@@ -738,24 +730,35 @@ font-family: "Furgatorio Titling", serif;
 }
 
 #hero .hero-eyebrow {
-  position: absolute;
-  z-index: 2;
-  top: 14px;
-  left: 15px;
-  right: 15px;
-  margin: 0;
-  color: #fff2e8;
-  font: 700 clamp(.7rem, 1.2vw, .9rem)/1.4 Arial, sans-serif;
-  text-transform: uppercase;
-  letter-spacing: .16em;
-  text-shadow: 0 2px 8px #322;
+ #hero .hero-eyebrow {
+    position: absolute;
+    top: 40px;
+    left: 0;
+    right: 0;
+    width: 100%;
+
+    margin: 0;
+    padding: 0 15px;
+
+    text-align: center;
+    color: #64283a;
+
+    font-family: Georgia, serif;
+    font-size: clamp(0.8rem, 1.2vw, 1rem);
+    font-weight: bold;
+
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+
+    z-index: 2;
+}
 }
 
 #hero > p:not(.hero-eyebrow) {
   margin-top: 12px;
 }
 
-/* About: red map on the left, Hokkaido landscape fading in at right. */
+
 
 #about {
   width: 100%;
@@ -836,7 +839,6 @@ font-family: "Furgatorio Titling", serif;
   mask-image: linear-gradient(to right, transparent 0%, #000 22%);
 }
 
-/* Food: screenshot layout (three on top, two centered underneath). */
 
 #guide .food-gallery {
   max-width: 1130px;
@@ -1019,5 +1021,416 @@ font-family: "Furgatorio Titling", serif;
 
   .footer-disclaimer {
     font-size: .66rem;
+  }
+}
+
+
+/* GALLERY LAYOUT: five cards with the description beside Sapporo. */
+#gallery .gallery-description {
+  grid-column: 2 / -1;
+  grid-row: 2;
+  align-self: center;
+  max-width: none;
+  margin: 0;
+  padding: 0 clamp(8px, 2vw, 28px);
+  color: var(--maroon-dark);
+  font-size: clamp(.9rem, 1.35vw, 1.08rem);
+  line-height: 1.75;
+  text-align: center;
+}
+
+#hero .hero-eyebrow {
+  left: 0;
+  right: 0;
+  width: 100%;
+  padding-inline: 16px;
+  text-align: center;
+}
+
+@media (max-width: 850px) {
+  #gallery .gallery-description {
+    grid-column: 2;
+    grid-row: 3;
+    padding: 0 8px;
+    font-size: .91rem;
+  }
+}
+
+@media (max-width: 600px) {
+  #gallery .gallery-description {
+    grid-column: 1 / -1;
+    grid-row: auto;
+    padding: 6px 0 0;
+    text-align: left;
+  }
+}
+
+
+#hero .hero-eyebrow {
+  width: 100%;
+  text-align: center;
+  left: 0;
+  right: 0;
+}
+
+#gallery {
+  padding-top: 55px;
+  padding-bottom: 65px;
+  background:
+    radial-gradient(circle at 13% 32%, rgba(236, 136, 72, .18), transparent 24%),
+    radial-gradient(circle at 80% 22%, rgba(236, 136, 72, .22), transparent 28%),
+    #fffaf8;
+}
+
+#gallery > h2 {
+  margin-bottom: 20px;
+}
+
+#gallery .gallery-intro {
+  width: min(100%, 1030px);
+  max-width: 1030px;
+  margin: 0 auto 30px;
+  font-size: 1rem;
+  line-height: 1.7;
+  text-align: center;
+  color: #5e3945;
+}
+
+#gallery .destination-gallery {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-rows: auto auto;
+  gap: 26px 32px;
+  width: min(100%, 1160px);
+  max-width: 1160px;
+  margin: 0 auto;
+}
+
+#gallery .destination-card {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 0;
+  padding: 11px 11px 17px;
+  min-height: 235px;
+  border-radius: 27px;
+  outline-offset: 5px;
+  background: var(--maroon);
+  cursor: pointer;
+  transition: transform .25s ease, box-shadow .25s ease;
+}
+
+#gallery .destination-card img {
+  width: 100%;
+  height: 155px;
+  object-fit: cover;
+  border-radius: 19px;
+}
+
+#gallery .destination-card figcaption {
+  margin-top: auto;
+  padding: 16px 0 0;
+  font-size: .92rem;
+  color: #fff;
+  letter-spacing: .04em;
+}
+
+#gallery .destination-card:hover,
+#gallery .destination-card:focus-visible {
+  transform: translateY(-7px);
+  box-shadow: 0 12px 30px rgba(99, 34, 51, .30);
+}
+
+#gallery .destination-card:nth-of-type(5) {
+  grid-column: 1;
+  grid-row: 2;
+}
+
+#gallery .hover-destination {
+  grid-column: 2 / -1;
+  grid-row: 2;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-width: 0;
+  min-height: 225px;
+  padding: 20px;
+  text-align: center;
+}
+
+#gallery .hover-name {
+  display: none;
+  font-family: Georgia, "Times New Roman", serif;
+  color: var(--maroon);
+  font-size: clamp(2.2rem, 5vw, 4.6rem);
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  animation: destinationReveal .3s ease both;
+}
+
+#gallery .destination-gallery:has(.destination-card:nth-of-type(1):is(:hover, :focus-visible)) .hover-name-1,
+#gallery .destination-gallery:has(.destination-card:nth-of-type(2):is(:hover, :focus-visible)) .hover-name-2,
+#gallery .destination-gallery:has(.destination-card:nth-of-type(3):is(:hover, :focus-visible)) .hover-name-3,
+#gallery .destination-gallery:has(.destination-card:nth-of-type(4):is(:hover, :focus-visible)) .hover-name-4,
+#gallery .destination-gallery:has(.destination-card:nth-of-type(5):is(:hover, :focus-visible)) .hover-name-5 {
+  display: block;
+}
+
+@keyframes destinationReveal {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+#guide {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  width: 100%;
+  padding: 52px 26px 70px;
+  background: #64283a;
+  text-align: center;
+}
+
+#guide::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  pointer-events: none;
+  opacity: .48;
+  background-image: url("food-decor.png");
+  background-size: min(100vw, 1500px) auto;
+  background-position: center top;
+  background-repeat: repeat-y;
+}
+
+#guide > h2 {
+  position: relative;
+  margin: 0 0 42px;
+  font-size: clamp(2.4rem, 5vw, 4.6rem);
+  color: #fff;
+}
+
+.food-feature {
+  position: relative;
+  width: min(100%, 950px);
+  margin: 0 auto 56px;
+  color: white;
+}
+
+.food-feature:last-child {
+  margin-bottom: 0;
+}
+
+.food-feature .food-photo {
+  display: block;
+  width: min(100%, 490px);
+  height: clamp(200px, 25vw, 305px);
+  margin: 0 auto 4px;
+  object-fit: contain;
+  filter: drop-shadow(0 0 25px rgba(248, 210, 193, .52));
+  transition: transform .3s ease;
+}
+
+.food-feature .food-photo:hover {
+  transform: translateY(-6px) scale(1.025);
+}
+
+.food-feature h3 {
+  margin: 0;
+  color: #fff;
+  font-size: clamp(1.8rem, 3vw, 2.85rem);
+  letter-spacing: .09em;
+  line-height: 1.1;
+  text-transform: uppercase;
+}
+
+.food-feature .food-japanese {
+  margin: 7px 0 16px;
+  color: #ffdbcc;
+  font-size: 1.15rem;
+}
+
+.food-feature .food-description {
+  width: min(100%, 850px);
+  margin: 0 auto 15px;
+  line-height: 1.7;
+  font-size: .99rem;
+}
+
+.food-feature .food-allergy {
+  margin: 0 auto;
+  width: min(100%, 850px);
+  color: #f7b8a2;
+  font-size: .85rem;
+  line-height: 1.6;
+}
+
+/* Below the food showcase: the itinerary table and allergy note. */
+.visit-planner {
+  width: min(100%, 1220px);
+  padding-top: 45px;
+  padding-bottom: 35px;
+}
+
+.visit-planner h2 {
+  margin: 0 0 18px;
+  font-size: clamp(2rem, 3.4vw, 3rem);
+}
+
+.table-scroll {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.visit-planner table {
+  width: 100%;
+  border-collapse: collapse;
+  font-family: Arial, sans-serif;
+  font-size: .9rem;
+  background: #fff;
+}
+
+.visit-planner th,
+.visit-planner td {
+  padding: 14px 16px;
+  border: 1px solid #dccbd0;
+  text-align: left;
+  vertical-align: middle;
+}
+
+.visit-planner th {
+  background: var(--maroon);
+  color: white;
+}
+
+.visit-planner tr:nth-child(even) td {
+  background: #fff1ec;
+}
+
+.prices-note {
+  margin: 10px 0 0;
+  color: #67565b;
+  font-size: .78rem;
+}
+
+.allergy-note {
+  margin: 0 auto 48px;
+  padding: 24px 30px;
+  width: min(92%, 1130px);
+  background: #eff0f7;
+  border-left: 5px solid var(--maroon);
+  font-family: Arial, sans-serif;
+}
+
+.allergy-note h2 {
+  margin: 0 0 12px;
+  font-size: 1.55rem;
+  letter-spacing: .03em;
+}
+
+.allergy-note p {
+  margin: 0 0 12px;
+  line-height: 1.6;
+}
+
+.allergy-note p:last-child {
+  margin-bottom: 0;
+}
+
+@media (max-width: 850px) {
+  #gallery .destination-gallery {
+    gap: 17px;
+  }
+
+  #gallery .destination-card {
+    min-height: 190px;
+  }
+
+  #gallery .destination-card img {
+    height: 120px;
+  }
+
+  #gallery .hover-destination {
+    min-height: 190px;
+  }
+}
+
+@media (max-width: 600px) {
+  #gallery .gallery-intro {
+    font-size: .92rem;
+    text-align: center;
+  }
+
+  #gallery .destination-gallery {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-rows: auto;
+    gap: 14px;
+  }
+
+  #gallery .destination-card {
+    min-height: 172px;
+    grid-column: auto;
+    grid-row: auto;
+  }
+
+  #gallery .destination-card:nth-of-type(5) {
+    grid-column: 1;
+    grid-row: 3;
+  }
+
+  #gallery .destination-card img {
+    height: 115px;
+  }
+
+  #gallery .hover-destination {
+    grid-column: 2;
+    grid-row: 3;
+    min-height: 172px;
+    padding: 5px;
+  }
+
+  #gallery .hover-name {
+    font-size: clamp(1.05rem, 4vw, 1.7rem);
+    word-break: break-word;
+  }
+
+  #guide {
+    padding: 40px 17px 50px;
+  }
+
+  #guide::before {
+    background-size: 130% auto;
+    opacity: .27;
+  }
+
+  .food-feature {
+    margin-bottom: 48px;
+  }
+
+  .food-feature .food-photo {
+    height: 215px;
+  }
+
+  .food-feature .food-description {
+    font-size: .92rem;
+  }
+
+  .visit-planner table {
+    min-width: 620px;
+  }
+
+  .allergy-note {
+    width: calc(100% - 36px);
+    padding: 22px 18px;
   }
 }
